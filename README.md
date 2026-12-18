@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Piero 👋
 
-<!--
-**turrapiero95-boop/turrapiero95-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GIS Data Analyst | Python, QGIS & ArcGIS | Climate data & Earth Observation**
+📍 Rome, Italy
 
-Here are some ideas to get you started:
+I work with geospatial and climate data: spatial analysis, satellite image
+classification, and Python workflows that make data processing faster and reproducible.
+Since 2022 I have worked on projects for research and institutional clients,
+from land cover classification to rainfall time series and geospatial web services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What I work with
+
+- **GIS:** QGIS, ArcGIS Pro and ArcGIS Online (Esri training)
+- **Geospatial services:** GeoServer, QGIS Server, ERDDAP
+- **Programming:** Python (Rasterio, workflow automation), R
+- **Remote sensing:** Landsat, WorldView-2, Orfeo ToolBox, supervised classification, change detection, accuracy assessment (SAR: training)
+- **Climate data:** NetCDF, CDO, sub-hourly rainfall, rainfall erosivity (RUSLE R-factor), Species Distribution Models
+- **Systems:** UNIX/Linux, Docker (basics)
+
+## 🎓 Training & events
+
+- Esri Training (MOOC): Enterprise GIS, GIS for Climate Action, Spatial Analysis
+- EO College: Introduction to Machine Learning for Earth Observation
+- Poster, Leonardo Conferences on Earth's Hydrological Cycle, Bologna (2025): soil loss from heavy rainfall events in Emilia-Romagna
+
+## 📫 Get in touch
+
+- LinkedIn: [Piero Turrà](https://www.linkedin.com/in/piero-turr%C3%A0-7557a6184)
